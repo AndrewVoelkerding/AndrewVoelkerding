@@ -362,9 +362,9 @@
             {% if web %}
             {# On-site only: items in their own spans/rows so a phone can stack them. The PDFs use the plain markup below. #}
             <div class="c-row"><span class="c-item">{{ data.phone }}</span><span class="c-sep"> | </span><span class="c-item">{{ data.email }}</span></div>
-            <div class="c-row"><span class="c-item"><a href="https://{{ data.website }}">{{ data.website }}</a></span></div>
+            <div class="c-row"><span class="c-item"><a href="https://{{ data.website }}">{{ data.website }}</a></span>{% if data.linkedin %}<span class="c-sep"> | </span><span class="c-item"><a href="{% if data.linkedin.startswith('http') %}{{ data.linkedin }}{% else %}https://{{ data.linkedin }}{% endif %}">{{ data.linkedin | replace('https://www.', '') | replace('https://', '') }}</a></span>{% endif %}</div>
             {% else %}
-            {{ data.phone }} | {{ data.email }} | <a href="https://{{ data.website }}">{{ data.website }}</a>
+            {{ data.phone }} | {{ data.email }} | <a href="https://{{ data.website }}">{{ data.website }}</a>{% if data.linkedin %} | <a href="{% if data.linkedin.startswith('http') %}{{ data.linkedin }}{% else %}https://{{ data.linkedin }}{% endif %}">{{ data.linkedin | replace('https://www.', '') | replace('https://', '') }}</a>{% endif %}
             {% endif %}
         </div>
 
@@ -374,10 +374,10 @@
                 <div class="job-title-cell"><h3>{{ data.education.school }}</h3></div>
                 <div class="meta-cell">{{ data.education.graduation }}</div>
             </div>
-            <div class="subtitle">{{ data.education.degree }} | GPA: {{ data.education.gpa }}</div>
+            <div class="subtitle">{{ data.education.degree }} | GPA: {{ data.education.gpa }}{% if data.education.honors %} | {{ data.education.honors }}{% endif %}</div>
             {% if data.education.certifications %}<p class="coursework-p"><strong>Certifications:</strong> {{ data.education.certifications | join(', ') }}</p>{% endif %}
             {% if data.education.courses %}<p><strong>Relevant Coursework:</strong> {{ data.education.courses }}</p>{% endif %}
-            {% if data.education.courses_next %}<p><strong>Planned Spring 2027:</strong> {{ data.education.courses_next }}</p>{% endif %}
+            {% if data.education.courses_next %}<p><strong>{{ data.education.courses_next_label or 'Upcoming Coursework' }}:</strong> {{ data.education.courses_next }}</p>{% endif %}
         </div>
 
         <h2>Skills</h2>
