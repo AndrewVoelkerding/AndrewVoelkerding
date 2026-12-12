@@ -1,4 +1,3 @@
-
 {
     "name": "Andrew Voelkerding",
     "location": "Cincinnati, OH",
@@ -17,35 +16,64 @@
             "Siemens NX Design Associate",
             "Milestones GD&T Certification (ASME Y14.5-2018)"
         ],
+        "courses_next_label": "Coursework (2026–2027)",
+        "courses_next": "Mechanics of Materials, Dynamics, Systematic Engineering Design, Controls I",
+        "courses": "",
         "badges": [
             "Baja SAE Suspension Team Member",
             "ASME Member",
             "Undue Ultimate"
         ],
-        "location": "West Lafayette, IN",
-        "courses": "",
-        "courses_next": "Mechanics of Materials, Fluid Mechanics, Systematic Engineering Design"
+        "location": "West Lafayette, IN"
     },
-    "projects": [
+    "skills": {
+        "design": "Siemens NX, SolidWorks, Fusion 360, ANSYS Mechanical, Siemens Teamcenter, GD&T",
+        "programming": "Python, NumPy, Pandas, MATLAB, C, Arduino, Soldering",
+        "manufacturing": "CNC CAM, FDM 3D Printing, Manual Machining, Laser Cutting",
+        "electrical": ""
+    },
+    "resume_projects": [
         {
-            "id": "baja-laa",
-            "title": "Baja SAE A-Arms & Suspension Mounts",
-            "subtitle": "Purdue Baja SAE Suspension Components",
-            "tags": [
-                "Solidworks",
-                "ANSYS FEA",
-                "Fabrication Jigging"
+            "points": [
+                "• Redesigned the billet aluminum upright using FEA at a 1.3 Factor of Safety (FoS) across 6 wheel force transducer load cases plus max braking, cutting mass 16% (1.35 → 1.13 lb) for a power-limited car.",
+                "• Applied DFM input from the steering and brakes lead to the geometry, and the upright is now being manufactured.",
+                "• Reinforced 3 suspension mounts and added 2 A-arm supports, coordinating with the suspension lead to reach a 1.3 FoS outside unmodeled weld regions across all load cases at minimal added weight.",
+                "• Designed backup front A-arms in SolidWorks for an upper-arm shock layout on the 2027 car, keeping the load path horizontal out of the spherical cups with a far-outboard bend for ground clearance, and checking motion and interference.",
+                "• Developed lower A-arm fabrication jigging to locate bent tubes, shock tabs, and fins in a single setup using aluminum blocks, MDF cutouts, locating pins, and 3D-printed supports."
             ],
-            "image": "baja_1.jpg",
-            "summary": "Designed backup shock-to-upper A-arms for the 2027 car, reinforced the shock-to-lower suspension mounts under bump-case FEA, and built fabrication jigging for the lower A-arms.",
-            "details": [
-                "Parametrically modeled front A-arms in SolidWorks for the shock-to-upper suspension architecture, the team's risk-mitigation backup to the new shock-to-lower (lower-arm) design for the 2027 car, optimizing geometry for maximum ground clearance while ensuring clean load paths.",
-                "Checked motion and interference for the upper-arm shock layout and integrated the components into the upper-level assembly of the shock-to-upper suspension.",
-                "Set up and iterated bump-case FEA for the full shock-to-lower suspension assembly planned for the car.",
-                "Reinforced three suspension mounts and added two A-arm supports, achieving a 1.3 Factor of Safety outside unmodeled weld regions under bump loading while maintaining component clearance.",
-                "Developed lower A-arm fabrication jigging to locate bent tubes, shock tabs, and fins in one setup using aluminum blocks, MDF cutouts, locating pins, and 3D-printed supports."
-            ]
+            "role": "Purdue Baja SAE Suspension"
         },
+        {
+            "points": [
+                "• Designed a welded sheet-metal front rocker in Siemens NX to replace the billet part, optimizing cutout geometry in ANSYS for a projected 18.8% weight reduction while meeting the 1.6 FoS target.",
+                "• Generated GD&T drawings and Fusion 360 CAM toolpaths for 3 parts, observing CNC setups to inform later CAD designs."
+            ],
+            "role": "Purdue Formula SAE Suspension"
+        },
+        {
+            "points": [
+                "• Designed a 21-tooth 1:1 spur gearset linking a 12V, 6 RPM worm gear motor to a deadbolt, turning it 90° in 2.5 seconds.",
+                "• Designed a lost-motion mechanism giving 90° of free rotation for key operation without backdriving the motor.",
+                "• Specified the motor and 7.4V 2000mAh battery with a Computer Engineering partner to meet a 25 kg-cm stall torque demand and a 3-week battery life target."
+            ],
+            "role": "Retrofit IoT Smart Lock"
+        }
+    ],
+    "engineering_experience": [
+        {
+            "points": [
+                "• Modeled an initial Siemens NX enclosure concept for a makeshift washdown booth to support management approval.",
+                "• Renovated onboarding documentation and designed a 3-part 3D-printed GD&T training set (base, MMC, and true position models with pins) so future engineering interns can learn tolerancing hands-on.",
+                "• Added a volume method to 2 quoting calculators (milling, turning) that finds passes and time from removal dimensions, material, and operation type, and built a 3rd for welding from bead area and length.",
+                "• Wrote the first Engineering Change Order SOP, giving new hires a written engineer workflow where none existed."
+            ],
+            "role": "Manufacturing Engineering Intern",
+            "company": "General Tool Company",
+            "location": "Cincinnati, OH",
+            "dates": "May 2026 – August 2026"
+        }
+    ],
+    "projects": [
         {
             "id": "baja-upright",
             "title": "Baja SAE Billet Aluminum Upright",
@@ -56,11 +84,57 @@
                 "DFM"
             ],
             "image": "UPT.jpg",
-            "summary": "Redesigned the billet aluminum upright to cut mass 16% (1.35 → 1.13 lb) while holding a 1.3 Factor of Safety.",
+            "summary": "Redesigned the billet aluminum upright to cut mass 16% (1.35 → 1.13 lb) for a power-limited car while holding a 1.3 Factor of Safety.",
             "details": [
                 "Redesigned the billet aluminum upright geometry from a 1.35 lb initial model, using FEA results to drive the changes.",
-                "Incorporated DFM input alongside the FEA results so the lighter geometry remains practical to machine from billet stock.",
-                "Reached 1.13 lb, a 16% mass reduction, at a 1.3 Factor of Safety."
+                "Incorporated DFM input from the steering and brakes lead alongside the FEA results so the lighter geometry remains practical to machine from billet stock.",
+                "Verified the design at a 1.3 Factor of Safety across 6 load cases from wheel force transducer data, plus a max-braking case at the caliper mount.",
+                "Reached 1.13 lb, a 16% mass reduction. The car is power limited, so cutting mass helps acceleration.",
+                "The redesigned upright is currently being manufactured and is expected to be finished after winter break."
+            ]
+        },
+        {
+            "id": "baja-laa",
+            "title": "Baja SAE A-Arms & Suspension Mounts",
+            "subtitle": "Purdue Baja SAE Suspension Components",
+            "tags": [
+                "Solidworks",
+                "ANSYS FEA",
+                "Fabrication Jigging"
+            ],
+            "image": "baja_1.jpg",
+            "summary": "Designed backup shock-to-upper A-arms for the 2027 car, reinforced the shock-to-lower suspension mounts under FEA, and built fabrication jigging for the lower A-arms.",
+            "details": [
+                "Parametrically modeled front A-arms in SolidWorks for the shock-to-upper suspension architecture, the team's risk-mitigation backup to the new shock-to-lower (lower-arm) design for the 2027 car, designing the geometry with ground clearance in mind and a horizontal load path out of the spherical cups.",
+                "Checked motion and interference for the upper-arm shock layout and integrated the components into the upper-level assembly of the shock-to-upper suspension.",
+                "Set up and iterated bump-case FEA for the full shock-to-lower suspension assembly planned for the car.",
+                "Reinforced three suspension mounts and added two A-arm supports, achieving a 1.3 Factor of Safety outside unmodeled weld regions across all load cases while maintaining component clearance.",
+                "Developed lower A-arm fabrication jigging to locate bent tubes, shock tabs, and fins in one setup using aluminum blocks, MDF cutouts, locating pins, and 3D-printed supports.",
+                "Coordinated with the suspension lead through regular advice and progress updates throughout the design work."
+            ]
+        },
+        {
+            "id": "smart-lock-retrofit",
+            "title": "Retrofit IoT Smart Lock",
+            "subtitle": "Electromechanical Door Automation",
+            "tags": [
+                "Siemens NX",
+                "3D Printing",
+                "Mechatronics"
+            ],
+            "image": [
+                "lock_1.jpg",
+                "lock_2.png",
+                "lock_3.png",
+                "lock_4.png",
+                "lock_5.jpg"
+            ],
+            "summary": "Designed a custom 3D-printed electromechanical mechanism to automate a deadbolt while preserving manual key operation.",
+            "details": [
+                "Engineered a custom 1:1 spur gear train (21 teeth) using Machinery's Handbook standards to interface a 12V 6-RPM worm gear motor with a standard door deadbolt, designed to drive 90 degrees in 2.5 seconds.",
+                "Designed an internal lost-motion 'butterfly' mechanism within the driven gear, enabling 90 degrees of free rotation for manual locking and unlocking without backdriving the high-reduction motor assembly.",
+                "Collaborated cross-functionally with a Computer Engineering student to define system packaging and power architecture for an IoT smart lock triggered by a piezo-knock sensor and proximity connection.",
+                "Co-specified the 12V motor, 100g 7.4V 2000mAh Li-ion battery, and system power requirements to ensure the mechanism met the 25 kg-cm stall torque demand while achieving our shared target of a three-week battery life."
             ]
         },
         {
@@ -71,12 +145,32 @@
                 "Siemens NX",
                 "ANSYS FEA"
             ],
-            "image": ["fsae_1.jpg", "fsae_2.jpg"],
-            "summary": "Designed welded front suspension rockers achieving ~18.8% weight reduction while maintaining a 1.6 Factor of Safety.",
+            "image": [
+                "fsae_1.jpg",
+                "fsae_2.jpg"
+            ],
+            "summary": "Designed welded front suspension rockers with a projected ~18.8% weight reduction at a 1.6 Factor of Safety.",
             "details": [
                 "Engineered a multi-piece fabricated suspension rocker in Siemens NX, replacing traditional billet stock with plate welded to a central structural sleeve",
                 "Designed to be manufactured with two cut pieces of sheet metal welded to a tube instead of using normal stock, which assisted in reducing weight.",
-                "Conducted linear static FEA studies in ANSYS Mechanical under peak braking and cornering load cases, reducing component mass by 18.8% while maintaining a 1.6 Factor of Safety."
+                "Conducted linear static FEA studies in ANSYS Mechanical under peak braking and cornering load cases, for a projected 18.8% mass reduction at a 1.6 Factor of Safety."
+            ]
+        },
+        {
+            "id": "gdt-models",
+            "title": "GD&T 3D-Printed Instructional Models",
+            "subtitle": "General Tool Company Onboarding Project",
+            "tags": [
+                "3D Printing",
+                "GD&T (ASME Y14.5-2018)",
+                "Additive Manufacturing"
+            ],
+            "image": "gdt_1.jpg",
+            "summary": "Designed a 3-part 3D-printed GD&T training set (base, MMC, and true position models with pins) for future engineering interns.",
+            "details": [
+                "Designed three printed components plus pins in CAD: a base, an MMC model, and a true position model.",
+                "Built so interns and new hires can handle tolerance zones physically while learning to read drawings.",
+                "Created alongside renovated onboarding documentation at General Tool Company; made for future onboarding use."
             ]
         },
         {
@@ -99,27 +193,9 @@
             ]
         },
         {
-            "id": "smart-lock-retrofit",
-            "title": "Retrofit IoT Smart Lock",
-            "subtitle": "Electromechanical Door Automation",
-            "tags": [
-                "Siemens NX",
-                "3D Printing",
-                "Mechatronics"
-            ],
-            "image": ["lock_1.jpg", "lock_2.png", "lock_3.png","lock_4.png","lock_5.jpg"],
-            "summary": "Designed a custom 3D-printed electromechanical mechanism to automate a deadbolt while preserving manual key operation.",
-            "details": [
-                "Engineered a custom 1:1 spur gear train (21 teeth) using Machinery's Handbook standards to interface a 12V 6-RPM worm gear motor with a standard door deadbolt, designed to drive 90 degrees in 2.5 seconds.",
-                "Designed an internal lost-motion 'butterfly' mechanism within the driven gear, enabling 90 degrees of free rotation for manual locking and unlocking without backdriving the high-reduction motor assembly.",
-                "Collaborated cross-functionally with a Computer Engineering student to define system packaging and power architecture for an IoT smart lock triggered by a piezo-knock sensor and proximity connection.",
-                "Co-specified the 12V motor, 100g 7.4V 2000mAh Li-ion battery, and system power requirements to ensure the mechanism met the 25 kg-cm stall torque demand while achieving our shared target of a three-week battery life."
-            ]
-        },
-        {
             "title": "Custom SFF PC Case",
             "subtitle": "V1 Design Complete — Pivoting to V2",
-            "tags" : [
+            "tags": [
                 "Siemens NX"
             ],
             "image": "case_1.png",
@@ -131,23 +207,6 @@
             ]
         },
         {
-            "id": "gdt-models",
-            "title": "GD&T 3D-Printed Instructional Models",
-            "subtitle": "General Tool Company Onboarding Project",
-            "tags": [
-                "3D Printing",
-                "GD&T (ASME Y14.5-2018)",
-                "Additive Manufacturing"
-            ],
-            "image": "gdt_1.jpg",
-            "summary": "Engineered custom physical models demonstrating True Position and MMC principles for intern training.",
-            "details": [
-                "Designed physical hands-on models in CAD to demonstrate complex geometric dimensioning concepts.",
-                "3D printed interactive inspection fixtures to be used during onboarding for future engineering interns.",
-                "Designed to help interns and new hires in visualizing tolerance zones during drawing analysis."
-            ]
-        },
-        {
             "id": "car-audio",
             "title": "Automotive Electronics & Speedometer Retrofit",
             "subtitle": "Custom Harnessing & Dashboard Integration",
@@ -156,7 +215,10 @@
                 "Wiring Harnesses",
                 "Automotive Systems"
             ],
-            "image": ["wiring_1.jpeg", "radio_1.jpg"],
+            "image": [
+                "wiring_1.jpeg",
+                "radio_1.jpg"
+            ],
             "summary": "Integrated custom automotive head units, backup cameras, and aftermarket dash clusters.",
             "details": [
                 "Soldered custom wiring harnesses to integrate upgraded radios with factory wiring seamlessly.",
@@ -164,51 +226,5 @@
                 "Retrofitted a modern digital speedometer cluster to preserve vehicle driver info displays post-radio replacement."
             ]
         }
-    ],
-     "engineering_experience": [
-    {
-      "points": [
-        "• Modeled an initial Siemens NX enclosure concept for high-pressure washdown environments to support a quote.",
-        "• Renovated onboarding documentation and designed hands-on 3D-printed GD&T models (datums, true position, MMC) to teach tolerancing fundamentals to future engineering interns.",
-        "• Rebuilt milling and turning calculators to estimate passes and cycle time by operation type, and generalized a welding calculator built for one application.",
-        "• Wrote the first Engineering Change Order SOP, documenting a process that had no written procedure."
-      ],
-      "role": "Manufacturing Engineering Intern",
-      "company": "General Tool Company",
-      "location": "Cincinnati, OH",
-      "dates": "May 2026 – August 2026"
-    }
-  ],
-  "resume_projects": [
-    {
-      "points": [
-        "• Redesigned the billet aluminum upright with FEA and DFM input, cutting mass 16% (1.35 → 1.13 lb) for a power-limited car at a 1.3 Factor of Safety (FoS) across 6 wheel force transducer load cases plus max braking at the caliper mount.",
-        "• Reinforced 3 suspension mounts and added 2 A-arm supports, achieving a 1.3 FoS outside unmodeled weld regions across all load cases while minimizing weight and maintaining component clearance.",
-        "• Designed backup front A-arms in SolidWorks for an upper-arm shock layout on the 2027 car, keeping the load path horizontal out of the spherical cups with a far-outboard bend for ground clearance, and checking motion and interference.",
-        "• Developed lower A-arm fabrication jigging to locate bent tubes, shock tabs, and fins in a single setup using aluminum blocks, MDF cutouts, locating pins, and 3D-printed supports."
-      ],
-      "role": "Purdue Baja SAE Suspension"
-    },
-    {
-      "points": [
-        "• Designed a welded sheet-metal front rocker in Siemens NX to replace the billet part, optimizing cutout geometry in ANSYS for a projected 18.8% weight reduction while meeting the 1.6 FoS target.",
-        "• Generated Fusion 360 CAM toolpaths and GD&T drawings for 3 parts, hand-finished wheel hub threads and holes, and observed 3-axis CNC setups to inform future CAD designs."
-      ],
-      "role": "Purdue Formula SAE Suspension"
-    },
-    {
-      "points": [
-        "• Designed a 21-tooth 1:1 spur gearset linking a 12V, 6 RPM worm gear motor to a deadbolt, turning it 90° in 2.5 seconds.",
-        "• Designed a lost-motion mechanism giving 90° of free rotation for key operation without backdriving the motor.",
-        "• Specified the motor and 7.4V 2000mAh battery with a Computer Engineering partner to meet a 25 kg-cm stall torque demand and a 3-week battery life target."
-      ],
-      "role": "Retrofit IoT Smart Lock"
-    }
-  ],
-  "skills": {
-    "design": "Siemens NX, SolidWorks, Fusion 360, ANSYS Mechanical, Siemens Teamcenter, GD&T",
-    "programming": "Python, NumPy, Pandas, MATLAB, C, Arduino, Soldering",
-    "manufacturing": "CNC CAM, FDM 3D Printing, Manual Machining, Laser Cutting",
-    "electrical": ""
-  }
+    ]
 }
